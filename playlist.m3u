@@ -9,15 +9,3 @@ https://jmp2.uk/plu-68b16d2282862c1f067dc763.m3u8
 https://d37aiu112stb78.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-l64mdrsnz9wn3/ad27c35c-f86a-499e-8d55-87149b913d05/3.m3u8
 #EXTINF:-1 tvg-id="Gulli.fr@SD" tvg-name="Gulli Prime" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/gulli-fr.png" group-title="Jeunesse",Gulli Prime
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/gulli/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="arte.fr@SD" tvg-name="Arte" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/arte-fr.png" group-title="Culture",Arte
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-name="Action Club" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD2300001UQ_20260528T055208SQUARE.png" group-title="Films & Séries",Action Club
-https://det2odutvx3tz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xjqxed9wi5nj8/FamilyClub_FR.m3u8
-#EXTINF:-1 tvg-name="Action Total" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR220000105_20250617T031603SQUARE.png" group-title="Films & Séries",Action Total
-https://pb-dklcfpa8kwk0j.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-dklcfpa8kwk0j/4391d798-7ecc-4a72-a41f-e817f90ee1ed/1.m3u8
-#EXTINF:-1 tvg-name="Rakuten Action" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/e87ece78-2a31-4a08-a673-6d08bb8f8a06-films-d-action-rakuten-tv-1621956489.png" group-title="Films & Séries",Rakuten Action
-https://action-rakuten-tv-fr.fast.rakuten.tv/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6068-playout/bf7eeed8-1331-4884-8ad5-7f92cbfc2dd8/4.m3u8
-#EXTINF:-1 tvg-name="Rakuten Thriller" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/6dd17394-15ca-4a98-88fb-a55b07ec5000-thrillers-rakuten-tv-1635839722-width200-quality100.jpeg" group-title="Films & Séries",Rakuten Thriller
-https://thriller-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6479-playout/master.m3u8
-#EXTINF:-1 tvg-name="Rakuten Sci-Fi" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/b44c79e9-a7da-406c-b3e2-48c20910e48b-width200-quality90.jpeg" group-title="Films & Séries",Rakuten Sci-Fi
-https://sci-fi-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-7161-playout/master.m3u8
