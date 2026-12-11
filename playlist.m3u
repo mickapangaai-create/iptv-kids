@@ -9,4 +9,6 @@ https://d37aiu112stb78.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/gulli/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Caillou.fr@SD" tvg-name="Gulli Prime" tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/61633a60b83c39718b80c718ad9b6a346a73cb3961813446fc0da382b71d02a6.jpg" group-title="Jeunesse",Caillou
 https://d1bl6tskrpq9ze.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_lgchannels-cdp-springserve/bb4259c2-de21-4036-8922-6b827f138728/3.m3u8
+#EXTINF:-1 tvg-id="ADN.fr@SD" tvg-name="ADN" tvg-logo="https://m.media-amazon.com/images/I/51s-YfZ2TlS.png" group-title="Jeunesse",ADN
+https://d3b73b34o7cvkq.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/61ac4062-d2a1-40bc-870d-69730eeca283/3.m3u8
 
