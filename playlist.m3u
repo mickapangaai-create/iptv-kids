@@ -1,20 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="YuGiOh.us@SD" tvg-name="Yu-Gi-Oh!" tvg-logo="https://i.imgur.com/Tl6aW2u.png" group-title="Jeunesse",Yu-Gi-Oh!
-https://amg01796-amg01796c16-rakuten-fr-7493.playouts.now.amagi.tv/1080p/index.m3u8
-#EXTINF:-1 tvg-name="Les Schtroumpfs" tvg-logo="https://images.pluto.tv/channels/68b16d2282862c1f067dc763/thumbnail_1760383271593.jpg" group-title="Jeunesse",Les Schtroumpfs
-https://jmp2.uk/plu-68b16d2282862c1f067dc763.m3u8
-#EXTINF:-1 tvg-name="Super Toon" tvg-logo="https://time2replay.com/wp-content/uploads/2023/05/supertoons-direct.jpg" group-title="Jeunesse",Super Toon
-https://d37aiu112stb78.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-l64mdrsnz9wn3/ad27c35c-f86a-499e-8d55-87149b913d05/3.m3u8
-#EXTINF:-1 tvg-id="Gulli.fr@SD" tvg-name="Gulli Prime" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/france/gulli-fr.png" group-title="Jeunesse",Gulli Prime
-https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/gulli/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="Caillou.fr@SD" tvg-name="Gulli Prime" tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/61633a60b83c39718b80c718ad9b6a346a73cb3961813446fc0da382b71d02a6.jpg" group-title="Jeunesse",Caillou
-https://d1bl6tskrpq9ze.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_lgchannels-cdp-springserve/bb4259c2-de21-4036-8922-6b827f138728/3.m3u8
-#EXTINF:-1 tvg-id="ADN.fr@SD" tvg-name="ADN" tvg-logo="https://m.media-amazon.com/images/I/51s-YfZ2TlS.png" group-title="Jeunesse",ADN
-https://d3b73b34o7cvkq.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/61ac4062-d2a1-40bc-870d-69730eeca283/3.m3u8
-#EXTINF:-1 tvg-id="100-Kidz.fr@SD" tvg-name="100-Kidz" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3400004L5_20251230T031031SQUARE.png" group-title="Jeunesse",100-Kidz
-https://amg02162-amg02162c4-samsung-fr-10083.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg02162-newenconnect-kidschannel-samsungfr/cb7c3e4d7b246fdbc8cf376cd5f842aade0162815d32d0636ea0539e24c1155bd7eff0c9eb4fbd697ec062812b53310d0c78ce07de6c19a08724fc0e733f070afe88b37bc7991919d581512c2eb86a5657fa1705a165137edcde1f0aae34a1365040bf473d0072c59621c90b2ed99056d2247c9bda88326222434fec051fbafd0bbcfee4555bd872a1af1c58f67e13b6c01bd6d11fbc9ed75d8c578e24f2479c91f48ace468785987ea856e46544017429cccd2b969d05b58ccd3a6bcc727d74243f91cb220dbe5dfc25617aba93e9aa77f41ac08865a76124b472e925e611ac1b608d3a8334c68cbdcd4b4238dea4110175e88da4fb53526e465364ebc9a4ba0f29d2ace8d81627aa032d2a99feca5babd61491b7278aa16e122dfa5c24f1929f8cf5b981469d6a9f89a4d87575476d000d914ee2b4599b788d36f8955316554312f9c115dcd08d1770435f968c5be3161992d29fcc8a5d6c84334d1aa04bf16f284080746075ee28b9bd396f822943c51635e95738850daded74bbf795b5486bf5edc644fe7de6fa5f81a14cfa3b4e2c68d9c5255141436ac3ae375d421eed71a4829aaf2773438691eaf1cf5434024367710499edea75dbc3801e1418c55c31733677339317dd7dd01043627790feb268b4fa3d60d6773b6cb08d4018b073e53362ecb03d/99/640x360_1442883/index.m3u8
-#EXTINF:-1 tvg-id="WASABI.fr@SD" tvg-name="WASABI" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/b2d8fc10-ce23-4c02-a72f-8fd81ff219fd-width200-quality90.jpeg" group-title="Jeunesse",WASABI
-https://amg01796-amg01796c3-rakuten-uk-2555.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg01796-fastmediafast-wasabii-rakutenuk/cb7c3e4d7b246fdbc8cf376cd5f842aade0162815d32d0636ea0539e24c1155bd7eff0c9eb4fbd697ec062812b53310d0c78ce07de6c19a08724fc0e733f070afe88b37bc7991919d581512c2eb86a5657fa1705a165137edcde1f0aae34a1365040bf473d0072c59621c90b2ed99056d2247c9bda88326222434fec051fbafd0bbcfee4555bd872a1af1c58f67e13b6c01bd6d11fbc9ed75d8c57d722f614c891f9d9ce468785c07ea856e4654459702ccecd2bc5990ae382ca3f6d9f732d74243f91cb220dbe5dfc25617aba93e9aa77f41ac08865a76124b472e925e611ac1b608d3a8334c68cbdcd4b4238dea4110175e88da4fb53526e465364ebc9a4ba0f29d2ace8d81627aa032d2a99feca5babd61491b7278aa16e122dfa5c24f1929f8cf5b981469d6a9f89a4d87575476d000d914ee2b4599b788d36f8955316554312f9c115dcd08d1770435f968c5be3161992d29fcc8a5d6c84334d1aa04bf16f284080746075ee28b9bd396f822943c51635e95738850daded74bbf795b5486bf5edc644fe7de6fa5f81a14cfa3b4e2c68d9c5255141436ac3ae375d421eed71a4829aaf2773438691eaf1cf5434024367710499edea75dbc3801e1418c55c31733677339317dd7dd01043627c90feb24788fa3d60153b9f9d7bc26288500be9d06013fd9c/29/640x360_1057680/index.m3u8
 #EXTINF:-1 tvg-id="ADNTVPlus.fr@SD" tvg-logo="https://i.imgur.com/HQZQyWt.png" group-title="Animation",ADN TV+ (720p)
 https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
 #EXTINF:-1 tvg-id="JapanimTV.be@SD" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/6b97e19f-4243-4d48-b794-ff8cf54d795f-profile_image-300x300.png" group-title="Animation;Kids",JapanimTV (1080p)
@@ -53,3 +37,19 @@ https://jmp2.uk/plu-611e6a9b4bb5790007a6f0f8.m3u8
 https://jmp2.uk/plu-652557d93fd33c000802f995.m3u8
 #EXTINF:-1 tvg-id="PlutoTVToons.de@FR" tvg-logo="https://images.pluto.tv/channels/6880aa28164eb4890282e803/colorLogoPNG_1760522020317.png" group-title="Kids",Pluto TV Toons FR (720p)
 https://jmp2.uk/plu-5f8eba14a4ffb8000764e950.m3u8
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3400004L5_20251230T031031SQUARE.png" group-title="02. France",100% Kidz
+https://tvradiozap.eu/1384
+#EXTINF:-1 tvg-id="FRBD5100001ZA" tvg-logo="https://m.media-amazon.com/images/I/51s-YfZ2TlS.png" group-title="02. France",ADN
+https://tvradiozap.eu/978
+#EXTINF:-1 tvg-id="FR4800002NE" tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/61633a60b83c39718b80c718ad9b6a346a73cb3961813446fc0da382b71d02a6.jpg" group-title="02. France",Caillou
+https://tvradiozap.eu/905
+#EXTINF:-1 tvg-id="Cartoonito.fr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/330px-Cartoonito_-_Logo_2021.svg.png" group-title="02. France",Cartoonito
+https://tvradiozap.eu/1391
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/68b16d2282862c1f067dc763/thumbnail_1760383271593.jpg" group-title="02. France",Les Schtroumpfs (Pluto)
+https://tvradiozap.eu/1385
+#EXTINF:-1 tvg-id="FRBD5100002NL" tvg-logo="https://time2replay.com/wp-content/uploads/2023/05/supertoons-direct.jpg" group-title="02. France",Supertoons
+https://tvradiozap.eu/1218
+#EXTINF:-1 tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/b2d8fc10-ce23-4c02-a72f-8fd81ff219fd-width200-quality90.jpeg" group-title="02. France",Wasabi
+https://tvradiozap.eu/652
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/611e6a9b4bb5790007a6f0f8/thumbnail.jpg" group-title="02. France",Retro Toons (Pluto)
+https://tvradiozap.eu/802
