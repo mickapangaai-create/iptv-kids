@@ -53,3 +53,8 @@ https://tvradiozap.eu/1218
 https://tvradiozap.eu/652
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/611e6a9b4bb5790007a6f0f8/thumbnail.jpg" group-title="02. France",Retro Toons (Pluto)
 https://tvradiozap.eu/802
+
+
+#EXTINF:-1 tvg-id="tf1@France" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/4b/TF1_S%C3%A9ries_Films_logo_2020.svg/330px-TF1_S%C3%A9ries_Films_logo_2020.svg.png" group-title="tf1;Series",tf1
+https://alive-tsf-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiI5MC42My4yMjkuMTU2IiwiY21jZCI6IiIsImV4cCI6MTc5NzcxNzg3OCwiZ2lkIjoiYzQzNWIzMjliY2I2NDE2Mzk4YzEzMjFlNWVhOTJkMDciLCJpYXQiOjE3OTc3MDM0NzgsImlzcyI6ImRlbGl2ZXJ5IiwibWF4YiI6MCwic3RlbSI6Ii9wcm9kL1RTRi9jbWFmL291dCIsInN1YiI6ImM0MzViMzI5YmNiNjQxNjM5OGMxMzIxZTVlYTkyZDA3IiwidmlkZW9pZCI6IiJ9.YPz84d6o2MYlFEpeCM5YZH5PUYuMDSMxho2qYOGQ_Fc/prod/TSF/cmaf/out/TSF-avc1_1200000=10000.m3u8
+
